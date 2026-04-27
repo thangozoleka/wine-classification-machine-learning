@@ -1,0 +1,5 @@
+Model,Accuracy,Cross_Validation_Score
+Random Forest,1.0,0.9673333333333334
+Support Vector Machine,0.9814814814814815,0.992
+Decision Tree,0.9629629629629629,0.8620000000000001
+K-Nearest Neighbors,0.9444444444444444,0.9673333333333334
